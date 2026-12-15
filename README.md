@@ -1,4 +1,4 @@
-# EdgeAI
+# 🚀 EdgeAI
 
 <p align="center">
   <img src="banner.png" alt="EdgeAI banner" />
@@ -16,7 +16,7 @@
 
 ---
 
-## Overview
+## 🌟 Overview
 
 EdgeAI is a responsive AI SaaS landing page built with React, TypeScript, Vite, and Tailwind CSS. It presents an AI platform with service highlights, company information, pricing plans, industry logos, and a strong call to action.
 
@@ -37,7 +37,7 @@ Key sections include:
 
 ---
 
-## Table of Contents
+## 📑 Table of Contents
 
 - [Features](#features)
 - [Tech Stack](#tech-stack)
@@ -49,7 +49,7 @@ Key sections include:
 
 ---
 
-## Features
+## ✨ Features
 
 - Responsive one-page landing experience
 - Light and dark theme support with persisted preferences
@@ -63,7 +63,7 @@ Key sections include:
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 - **React 18** - Component-based user interface
 - **TypeScript** - Static type checking
@@ -74,7 +74,7 @@ Key sections include:
 
 ---
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 react-landing-page/
@@ -115,14 +115,14 @@ react-landing-page/
 
 ---
 
-## Getting Started
+## ⚡ Getting Started
 
-### Prerequisites
+### 📋 Prerequisites
 
 - Node.js 18 or newer
 - npm
 
-### Installation
+### 🔧 Installation
 
 1. Clone the repository:
 
@@ -151,7 +151,7 @@ No environment variables are required.
 
 ---
 
-## Available Scripts
+## 📜 Available Scripts
 
 | Command | Description |
 | --- | --- |
@@ -162,7 +162,7 @@ No environment variables are required.
 
 ---
 
-## Customization
+## 🎨 Customization
 
 - Update page sections in `src/components/sections/`.
 - Add or change shared UI in `src/components/shared/`.
@@ -175,7 +175,7 @@ No environment variables are required.
 
 ---
 
-## Deployment
+## 🚀 Deployment
 
 1. Create the optimized build:
 
