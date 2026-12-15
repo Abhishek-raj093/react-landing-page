@@ -1,7 +1,7 @@
 # EdgeAI
 
 <p align="center">
-  <img src="public/assets/icon.svg" alt="EdgeAI logo" width="120" />
+  <img src="banner.png" alt="EdgeAI banner" />
 </p>
 
 <div align="center">
